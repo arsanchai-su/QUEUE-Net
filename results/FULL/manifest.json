@@ -1,0 +1,75 @@
+{
+ "mode": "FULL",
+ "version": "v3",
+ "cfg": {
+  "sites": [
+   "caltech",
+   "jpl",
+   "office001"
+  ],
+  "start": "2018-11-01",
+  "end": "2020-06-30",
+  "split": {
+   "train_end": "2019-09-30",
+   "val_end": "2019-10-31",
+   "cal_end": "2019-11-30",
+   "test_end": "2020-02-29"
+  },
+  "covid": {
+   "start": "2020-03-16",
+   "end": "2020-06-30"
+  },
+  "seeds": [
+   0,
+   1,
+   2
+  ],
+  "epochs": 40,
+  "patience": 6,
+  "train_every": 1,
+  "eval_every": 3,
+  "S": 300,
+  "n_boot": 1000,
+  "dt_min": 15,
+  "H": 96,
+  "L": 128,
+  "Tcap": 192,
+  "QLEV": [
+   0.05,
+   0.1,
+   0.2,
+   0.3,
+   0.4,
+   0.5,
+   0.6,
+   0.7,
+   0.8,
+   0.9,
+   0.95
+  ],
+  "models": [
+   "SNaive-EQ",
+   "QGBDT",
+   "MQ-LSTM",
+   "BU-static",
+   "QUEUE-Net"
+  ],
+  "ablations": [
+   "QUEUE-noState",
+   "QUEUE-noIntent",
+   "QUEUE-noAFT",
+   "QUEUE-noCox",
+   "QUEUE-noE2E",
+   "QUEUE-noPhys"
+  ],
+  "lam_reg": 0.01,
+  "tz": "America/Los_Angeles",
+  "rating_q": 0.9,
+  "api": "https://ev.caltech.edu/api/v1/"
+ },
+ "pmax": 6.813671660473171,
+ "device": "cuda",
+ "torch": "2.14.1+cu130",
+ "minutes": 178.73456403414409,
+ "dataset": "ACN-Data (Lee, Li, Low, e-Energy 2019, doi:10.1145/3307772.3328313)"
+}
