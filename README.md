@@ -51,6 +51,7 @@ QUEUE-Net/
 │   ├── tables/bootstrap.csv                   # paired day-block bootstrap, Holm-adjusted p-values
 │   ├── tables/leakage_inflation.csv           # CRPS ratios between protocols
 │   ├── tables/inventory.csv                   # sessions, users, EVSEs and load per site
+│   ├── tables_extra/                          # per-site, selected-horizon, full CQR and ablation tables of the paper
 │   ├── kernels/                               # learned charging-time survival kernels
 │   └── manifest.json                          # configuration and versions of the run
 ├── figures/                                   # figures of the paper (700 dpi)
